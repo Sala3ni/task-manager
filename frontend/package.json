@@ -9,13 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.2.4",
-    "geist": "^1.7.0",
-    "motion": "^12.38.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router-dom": "^7.4.0",
-    "tailwindcss": "^4.2.4"
+    "react-router-dom": "^7.4.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.10",
