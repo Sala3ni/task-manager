@@ -1,0 +1,15 @@
+# Optional: In Railway service → Settings → set builder to Nixpacks (not Docker).
+# Preferred: keep Dockerfile (see railway.toml).
+
+[phases.setup]
+nixPkgs = ["nodejs_22"]
+
+[phases.install]
+cmds = ["npm run install:all"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+# Railway sets PORT; same as Dockerfile CMD
+cmd = "cd backend && npx prisma db push && node dist/index.js"
